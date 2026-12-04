@@ -1,0 +1,8 @@
+.search-bar input[type="text"] {
+  float: right;
+  padding: 6px;
+  border: none;
+  margin-right: 16px;
+  font-size: 17px;
+  border-radius: 20px;
+}

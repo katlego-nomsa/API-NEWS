@@ -1,0 +1,99 @@
+@import url('https://googleapis.com');
+
+body {
+  background-color: #F3EFE6;
+  color: #1A1A1A;
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 0;
+  border-bottom: 1px solid #1A1A1A;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.container:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.image-container {
+  flex: 1;
+}
+
+.image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.content {
+  flex: 1;
+}
+
+
+.content h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #1A1A1A;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+
+.content p {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #2B2B2B;
+  text-align: justify; 
+  margin-bottom: 14px;
+}
+
+
+.read-more {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #1A1A1A;
+  text-decoration: none;
+  background-color: #dfca9a;
+  padding: 8px 16px;
+  border-radius: 16px;
+}
+
+.share-button {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #1A1A1A;
+  text-decoration: none;
+  background-color: #dfca9a;
+  padding: 8px 16px;
+  border-radius: 16px;
+  margin-left: 10px; 
+}
+
+.share-icon {
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+.bookmark-icon {
+  vertical-align: middle;
+  margin-right: 6px;
+  
+}
+

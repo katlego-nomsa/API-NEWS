@@ -1,0 +1,56 @@
+@import url('https://googleapis.com');
+
+.navbar{
+    background-color: #725d2c;
+    overflow: hidden;
+}
+
+.navbar-logo{
+    float: left;
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight:bolder;
+    font-size: 30px;
+    padding-top: 20px;
+}
+
+.categories{
+    float: left;
+    display: block;
+    color: white;
+    text-align: center;
+    margin-left: 40px;
+    text-decoration: none;
+}
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    height: auto;       
+    padding: 14px 12px;
+    gap: 12px;
+  }
+
+  .navbar-links {
+    display: flex;
+    flex-wrap: wrap;    
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    gap: 8px 14px;
+  }
+
+  .search-bar {
+    width: 100%;
+    max-width: 320px;
+    margin-top: 6px;
+  }
+
+  .search-bar input {
+    width: 100%;
+  }
+}
