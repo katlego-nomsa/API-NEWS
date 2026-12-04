@@ -1,0 +1,30 @@
+.status-box {
+  text-align: center;
+  padding: 48px 20px;
+  margin: 32px 0;
+  border-top: 1px solid #1A1A1A;
+  border-bottom: 1px solid #1A1A1A;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.25rem;
+}
+
+.error-box p {
+  color: #8B1E1E;
+}
+
+.retry-btn {
+  margin-top: 12px;
+  padding: 8px 18px;
+  background-color: #1A1A1A;
+  color: #F3EFE6;
+  border: none;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+}
+
+.retry-btn:hover {
+  opacity: 0.85;
+}
